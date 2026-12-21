@@ -8,7 +8,7 @@
 
 ## About me
 
-I'm a **Full Stack Software Developer** with a background in Systems Analysis and Development at the Federal University of Rio Grande do Norte (UFRN), 2026.
+I'm a **Full Stack Software Developer** with a background in Systems Analysis and Development at the Federal University of Rio Grande do Norte (UFRN).
 
 My professional experience spans web and mobile development, backend services, API integrations, cloud computing, automation and software maintenance. I also have knowledge of data science, data analysis and machine learning, and an interest in data engineering and artificial intelligence.
 
