@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Leandro Eloi de Oliveira — Software Engineering, Data and AI"/>
+  <img src="assets/hero.svg" width="100%" alt="Leandro Eloi — Software Engineering, Data and AI"/>
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/leandrooeloi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-Connect-0b2034?style=for-the-badge&logo=linkedin&logoColor=7ce6d5&labelColor=101b2a"/></a>
